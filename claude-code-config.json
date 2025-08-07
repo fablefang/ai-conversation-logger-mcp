@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "conversation-logger": {
+      "command": "node",
+      "args": ["/Users/allanf/Projects/ai/mcp/ai-conversation-logger-mcp/dist/index.js"]
+    }
+  },
+  "hooks": {
+    "conversation-end": "node /Users/allanf/Projects/ai/mcp/ai-conversation-logger-mcp/scripts/auto-log.js"
+  }
+}

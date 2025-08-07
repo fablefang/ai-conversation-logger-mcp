@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "conversation-logger": {
+      "command": "node",
+      "args": ["/Users/allanf/Projects/ai/mcp/ai-conversation-logger-mcp/dist/index.js"]
+    }
+  }
+}

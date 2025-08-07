@@ -1,0 +1,8 @@
+{
+  "hooks": [
+    {
+      "event": "Stop",
+      "command": "node /Users/allanf/Projects/ai/mcp/ai-conversation-logger-mcp/scripts/simple-auto-log.js"
+    }
+  ]
+}
