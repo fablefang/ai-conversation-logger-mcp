@@ -4,6 +4,10 @@
 
 An intelligent MCP (Model Context Protocol) server designed specifically for AI assistants to automatically log and manage conversation history with developers.
 
+<a href="https://glama.ai/mcp/servers/@fablefang/ai-conversation-logger-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@fablefang/ai-conversation-logger-mcp/badge" alt="AI Conversation Logger MCP server" />
+</a>
+
 ## 🎯 Core Features
 
 - **🤖 AI-Driven Logging** - All content is determined and provided by the AI assistant
